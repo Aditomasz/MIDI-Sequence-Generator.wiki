@@ -12,11 +12,6 @@
 
 ---
 
-## Setting Up the Environment
-Before starting with the MIDI sequence generator, ensure your environment is correctly set up with necessary directories for models, data, and outputs. The setup process also checks for CUDA availability to leverage GPU acceleration.
-
----
-
 ## Preparing Data
 ### `prepare_data` Function
 
