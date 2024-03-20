@@ -1,7 +1,6 @@
 # Welcome to the [MIDI-Sequence-Generator](https://github.com/Aditomasz/MIDI-Sequence-Generator) Wiki!
 
 ## Table of Contents
-- [Setting Up the Environment](#setting-up-the-environment)
 - [Preparing Data](#preparing-data)
 - [Creating a GPT Model](#creating-a-gpt-model)
 - [Creating an LSTM Model](#creating-an-lstm-model)
